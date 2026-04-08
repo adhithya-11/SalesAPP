@@ -1,0 +1,41 @@
+CustomerCode,CustomerName,Country,Age,Product,Amount,Year,Year_only,Month,Month_Name
+1001,Adorjan,USA,37,Shoes,500,2016-01-05,2016.0,1.0,January
+1004,Benjamin,USA,41,Shoes,500,2016-02-12,2016.0,2.0,February
+1006,Ashish,India,35,Cap,200,2016-03-02,2016.0,3.0,March
+1007,William,USA,27,Shirt,300,2016-03-11,2016.0,3.0,March
+1009,Ritesh,Nepal,22,Shoes,500,2016-04-04,2016.0,4.0,April
+1012,Anish,Nepal,26,Shoes,500,2016-05-03,2016.0,5.0,May
+1014,Manoj,India,29,Cap,250,2016-06-04,2016.0,6.0,June
+1016,Robert,USA,47,Shirt,300,2016-07-05,2016.0,7.0,July
+1018,Sangita ,Nepal,27,Shirt,300,2016-08-12,2016.0,8.0,August
+1020,Aditya,India,23,Cap,250,2016-09-08,2016.0,9.0,September
+1021,Surendra ,Nepal,34,Shirt,300,2016-10-07,2016.0,10.0,October
+1026,Suresh,India,33,Cap,250,2017-01-02,2017.0,1.0,January
+1030,Nirmala,Nepal,24,Shirt,300,2017-03-07,2017.0,3.0,March
+1033,Amar,Nepal,25,Shirt,300,2017-04-02,2017.0,4.0,April
+1038,Dilip ,India,42,Shirt,300,2017-06-01,2017.0,6.0,June
+1039,Rashmi,Nepal,27,Cap,250,2017-06-12,2017.0,6.0,June
+1041,Karishma,India,29,Cap,250,2017-07-04,2017.0,7.0,July
+1043,Yogesh,India,19,Shoes,500,2017-08-10,2017.0,8.0,August
+1045,Lillian,USA,41,Cap,250,2017-09-03,2017.0,9.0,September
+1050,Samir,Nepal,28,Shirt,300,2018-01-04,2018.0,1.0,January
+1052,Narendra,India,21,Shirt,300,2018-02-12,2018.0,2.0,February
+1054,Alyssa,USA,23,Cap,250,2018-03-05,2018.0,3.0,March
+1057,Emily,USA,17,Cap,250,2018-04-01,2018.0,4.0,April
+1060,Franco ,USA,31,Cap,250,2018-05-03,2018.0,5.0,May
+1063,Stephan,USA,38,Shirt,300,2018-06-11,2018.0,6.0,June
+1066,Ruby,USA,30,Shirt,300,2018-07-03,2018.0,7.0,July
+1067,Surya,India,16,Cap,250,2018-07-12,2018.0,7.0,July
+1070,Shrikant ,India,28,Cap,250,2018-08-04,2018.0,8.0,August
+1074,Lila,USA,21,Shoes,500,2018-12-02,2018.0,12.0,December
+1077,Alaina,USA,28,Shoes,500,2019-01-05,2019.0,1.0,January
+1082,Sameer,India,24,Cap,250,2019-02-02,2019.0,2.0,February
+1083,Michelle,USA,36,Shoes,500,2019-02-11,2019.0,2.0,February
+1086,Deepa,India,27,Shoes,500,2019-03-01,2019.0,3.0,March
+1087,Ram ,Nepal,34,Cap,250,2019-03-09,2019.0,3.0,March
+1091,Aria,USA,30,Shoes,500,2019-04-01,2019.0,4.0,April
+1092,Reetu,Nepal,26,Shirt,300,2019-04-12,2019.0,4.0,April
+1097,Jayala,USA,28,Shoes,500,2019-05-01,2019.0,5.0,May
+1098,Ravindra,India,35,Shirt,300,2019-05-02,2019.0,5.0,May
+1099,Gopal ,Nepal ,38,Cap,250,2019-07-05,2019.0,7.0,July
+1006,Ashish,India,35,Cap,200,2016-03-02,2016.0,3.0,March
